@@ -72,7 +72,7 @@ function JobCard({ Jobs, app }) {
     } catch (e) {
       console.log(e);
       console.error(e.message);
-      toast.error(error.response?.data?.message || "Something went wrong!");
+      toast.error(e.response?.data?.message || "Something went wrong!");
     } finally {
       setLoading(false);
     }
